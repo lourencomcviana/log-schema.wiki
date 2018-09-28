@@ -1,4 +1,3 @@
-Filter error by one or more contexts
 ``` sql
 select * from log_audit.v_log_recent
 wHERE ID_CONTEXT IN (
